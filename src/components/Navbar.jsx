@@ -21,7 +21,7 @@ const Navbar = () => {
         <div className="bg-black text-white fixed top-0 left-0 w-full z-50 text-sm sm:text-base">
             {/* Contact Section */}
             <div className="flex flex-col sm:flex-row justify-between items-center px-4 sm:px-8 py-2 text-xs sm:text-sm max-w-7xl mx-auto">
-                <div className="flex flex-wrap gap-3 items-center">
+                <div className="flex flex-wrap gap-2 items-center">
                     <img src={phone} alt="Call us" className="w-5 sm:w-6" />
                     <a href="tel:12025059000" className="hover:underline">
                         1(202)505-9000
@@ -33,8 +33,8 @@ const Navbar = () => {
                 </div>
                 <div className="flex gap-2 sm:gap-3 items-center mt-2 sm:mt-0">
                     <p>Rate us on</p>
-                    <img src={yelp} alt="Yelp" className="w-5 sm:w-6" />
-                    <img src={google} alt="Google" className="w-5 sm:w-6" />
+                    <img src={yelp} alt="Yelp" className="w-4 sm:w-4" />
+                    <img src={google} alt="Google" className="w-4 sm:w-4" />
                 </div>
             </div>
 
